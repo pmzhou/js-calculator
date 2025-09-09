@@ -1,0 +1,78 @@
+#calculatorBody {
+    
+    background-color: rgb(210, 207, 207);
+    width: 20%;
+    height: auto;
+    padding: 4px 8px 8px 8px;
+    border: 1px solid #9999;
+    border-radius: 8px;
+
+}
+
+#display {
+    font-family: "Bitcount Prop Single";
+    background-color: aliceblue;
+    border: 1px solid #9998;
+    padding: 4px 0px 4px 0px;
+    line-height: 130%;
+    font-size: 50px;
+    height: 80px;
+    margin-top: 25px;
+    color: #5CB3FF;
+    text-align: right;
+    margin-bottom: 25px;
+}
+
+#numbers {
+    /* width: 95%;
+    font-family: orbitron;
+    margin: auto; */
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 95%;
+    margin: auto;
+
+
+}
+
+.number-btn {
+    /* justify-content: space-evenly; */
+    font-size: 34px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 15px;
+    /* row-gap: 10px; */
+    /* margin: 15px; */
+    cursor: pointer;
+}
+#operators {
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    font-size: 18px;
+    margin-bottom: 25px;
+    gap: 10px;
+    
+}
+
+.operator-btn {
+    padding: 15px 25px;
+    row-gap: 10px;
+    background-color: yellow;
+    border: none;
+    border-radius: 5px;
+    font-size: 24px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+#controllers {
+
+}
